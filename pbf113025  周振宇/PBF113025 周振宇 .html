@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PBF113025周振宇</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        *{
+          margin:0;
+          padding:0;
+          list-style: none;
+        }
+        .a{
+         background-color:#ffa;
+         padding : 20px ;
+      }
+      body{
+        background-color: aqua;
+      }
+      .offcanvas-header{
+        background-color: bisque;
+      }
+      .offcanvas-body{
+        background-color: aquamarine;
+      }
+    </style>
+  </head>
+  <body>
+    
+
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+            <img src="https://picsum.photos/id/384/1200/260" class="d-block w-100 h-10" alt="...">
+            <div class="carousel-caption d-none d-md-block">
+                <h5>台灣有個阿里山</h5>
+                <p>故事是指過往發生的事，包含真實發生過歷史</p>
+            </div>
+            </div>
+            <div class="carousel-item">
+            <img src="https://picsum.photos/id/782/1200/260" class="d-block w-100 h-10" alt="...">
+            <div class="carousel-caption d-none d-md-block">
+                <h5>台灣有個阿里山</h5>
+                <p>故事是指過往發生的事，包含真實發生過歷史</p>
+            </div>
+            </div>
+            <div class="carousel-item">
+            <img src="https://picsum.photos/id/889/1200/260" class="d-block w-100 h-10" alt="...">
+            <div class="carousel-caption d-none d-md-block">
+                <h5>台灣有個阿里山</h5>
+                <p>故事是指過往發生的事，包含真實發生過歷史</p>
+            </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a  class="navbar-brand" class="btn btn-primary"  data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions" href="#">關於公司歷史</a>
+            <button class="navbar-toggler"  data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">首頁</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="https://www.nptu.edu.tw/index.php">屏大</a>
+                </li>
+                <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    相關連結
+                </a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="https://khcc.kcg.gov.tw/rwd_home01.aspx?ID=13">高雄市政府文化局</a></li>
+                    <li><a class="dropdown-item" href="https://culture.tainan.gov.tw/">台南市政府文化局</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="https://www.cultural.pthg.gov.tw/Default.aspx">屏東縣政府文化處</a></li>
+                </ul>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">建構中</a>
+                </li>
+            </ul>
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+            </div>
+            <h5 id="mytime"></h5>
+            <script>
+                showTime(); 
+
+                function showTime () {
+                var d = new Date(); 
+                document.getElementById("mytime") . innerHTML=
+                d. toLocaleTimeString();
+                setTimeout(showTime,1000);
+            }
+            </script>
+        </div>
+    </nav>
+    
+
+        <div class="offcanvas offcanvas-start" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions" aria-labelledby="offcanvasWithBothOptionsLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="offcanvasWithBothOptionsLabel">Backdrop with scrolling</h5>
+                
+            </div>
+            <div class="offcanvas-body">
+                <p>Try scrolling the rest of the page to see this option in action.</p>
+            </div>
+        </div>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-12 col-md-3 g-2">
+                <div class="list-group">
+                    <a href="#" class="list-group-item list-group-item-action active" aria-current="true">
+                       我們的服務
+                    </a>
+                    <a href="Ch1.html" class="list-group-item list-group-item-action">看蜂炮</a>
+                    <a href="Ch2.html" class="list-group-item list-group-item-action">鹽檸檬食譜</a>
+                    <a href="Ch3.html" class="list-group-item list-group-item-action">旅遊攝影網</a>
+                    
+                </div>
+            </div>
+             <meta property="og:image" content="https://picsum.photos/id/684/1200/630" />
+            <div class="col-12 col-md-9">
+                <h3>主要服務項目</h3>
+                <p>故事是指過往發生的事，包含真實發生過歷史，如史書，也包含了從未發生過的虛擬故事，例如電影或小說。有很多種媒介可以乘載故事，例如:文字、聲音、及影像等。電影、電視劇、小說、遊戲、漫畫、ACG中的故事通常稱為劇情。故事透過敘述的方式闡述幾個情節，對於研究歷史上文化的傳播與分布具有很大作用。一些研究認為，所有的人類文化都有故事</p>
+                <div class="row">
+                    <div class="col-12 col-md-3 ">
+                        <div class="card" >
+                            <img src="https://picsum.photos/id/684/1200/630" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h3>你好嗎</h3>
+                                <p class="card-text">故事是指過往發生的事，包含真實發生過歷史，如史書，也包含了從</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3">
+                       <div class="card">
+                            <img src="https://picsum.photos/id/694/1200/630" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h3>你好嗎</h3>
+                                <p class="card-text">故事是指過往發生的事，包含真實發生過歷史，如史書，也包含了從</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3">
+                       <div class="card">
+                            <img src="https://picsum.photos/id/654/1200/630" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h3>你好嗎</h3>
+                                <p class="card-text">故事是指過往發生的事，包含真實發生過歷史，如史書，也包含了從</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 ">
+                       <div class="card" >
+                            <img src="https://picsum.photos/id/674/1200/630" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h3>你好嗎</h3>
+                                <p class="card-text">故事是指過往發生的事，包含真實發生過歷史，如史書，也包含了從</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12 col-md-3 ">
+                        <div class="card" >
+                            <img src="https://picsum.photos/id/683/1200/630" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h3>你好嗎</h3>
+                                <p class="card-text">故事是指過往發生的事，包含真實發生過歷史，如史書，也包含了從</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3">
+                       <div class="card">
+                            <img src="https://picsum.photos/id/693/1200/630" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h3>你好嗎</h3>
+                                <p class="card-text">故事是指過往發生的事，包含真實發生過歷史，如史書，也包含了從</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3">
+                       <div class="card">
+                            <img src="https://picsum.photos/id/653/1200/630" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h3>你好嗎</h3>
+                                <p class="card-text">故事是指過往發生的事，包含真實發生過歷史，如史書，也包含了從</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 ">
+                       <div class="card" >
+                            <img src="https://picsum.photos/id/672/1200/630" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h3>你好嗎</h3>
+                                <p class="card-text">故事是指過往發生的事，包含真實發生過歷史，如史書，也包含了從</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav aria-label="Page navigation example">
+            <ul class="pagination justify-content-center">
+                <li class="page-item">
+                <a class="page-link" href="#" aria-label="Previous">
+                    <span aria-hidden="true">&laquo;</span>
+                </a>
+                </li>
+                <li class="page-item"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item">
+                <a class="page-link" href="#" aria-label="Next">
+                    <span aria-hidden="true">&raquo;</span>
+                </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <div class="a text-center">
+       &copy;PBF113025周振宇
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
